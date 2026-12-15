@@ -6,11 +6,8 @@ study go, vitejs, some react modern lang stuff this is for portfolio tho
 but no time now 
 
 https://sim.kornz.net GOT CHAMPION IN easykid compettion tech start up!()<br>
-https://atmozlife.com/admin (cleanedup)<br>
-https://atmozlife.com/note (new)<br>
 https://kornz.net (unfinished lazy to continue) <br>
 https://box.kornz.net(cleanedup) (acts like dropbox ai style and closed) <br>
-https://api.rtaf.net(cleanedup) <br>
 https://hwnnotes.kornz.net(RUNS now!) school thigns like summary notes into that<br>
 https://hwndreambox.kornz.net(RUNS now!) ahh ticket like school<br>
 <br>
@@ -18,9 +15,6 @@ feature: <br>
 sim.kornz.net, <br>
 hwnnotes.kornz.net, <br>
 hwndreambox.kornz.net, <br>
-fininfo.rtaf.net, <br>
-homemaster.rtaf.net, <br>
-homefts.rtaf.net <br>
 <br>
 all works that in thsi list is private repos acts like backup <br>
 highly thank claudecode,antigravity,kilo,kimicode for making websites and eating my moeny <br>
